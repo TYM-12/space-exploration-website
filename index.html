@@ -3,44 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Space Exploration</title>
+    <style>
+        h1{
+            text-align: center;
+            font-family: ;
+            font-size: 40px;
+            color: #ffff;
+            text-align: center;
+        }
+        h2{
+            font-family: Verdana, helvetica, sans-serif;
+            font-size: 22px;
+            color: #ffff;
+            text-align: center;
+        }
+        h3{
+            font-family: Verdana, helvetica, sans-serif;
+            font-size: 22px;
+            color: #ffff;
+            text-align: center;
+        }
+        h4{
+            font-family: Verdana, helvetica, sans-serif;
+            font-size: 22px;
+            color: #ffff;
+            text-align: center;
+        }
+        p{
+            font-family: Verdana, helvetica, sans-serif;
+            font-size: 20px;
+            color: #ffff;
+            text-align: center;
+        }
+        img{
+            margin: auto;
+            display: block;
+        }
+        td, th, table{
+            border: 2px solid #ffff;
+            border-collapse: collapse;
+            color: #ffff;
+            margin: auto;
+        }
+        form{
+            color: #ffff;
+            margin: auto;
+        }
+
+        .intro{
+            min-height: 320px;
+            padding: 48px 24px;
+
+            background-image: url("pictures/cats_paw_combo.jpg");
+            background-repeat: no-repeat;
+            background-position: center;
+            background-size: cover;
+        }
+        body{
+            background-image: url("pictures/cats_paw_combo.jpg");
+
+        }
+        .center{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            margin: auto;
+        }
+    </style>
 </head>
 <body>
     <div>
-        <h1>Space exploration</h1>
+        <div name="intro">
+            <h1>Space exploration</h1>
 
-        <img src="/pictures/spaceship.png" alt="spaceship">
+            <img src="pictures/spaceship.png" alt="spaceship" width="500px">
 
-        <p>Space exploration is the physical investigation of outer space
-            using crewed spacecraft and uncrewed robotic probes. It expands
-            our understanding of the universe, uncovers potential
-            extraterrestrial resources, and drives groundbreaking
-            technologies—like satellite communications and water purification
-            —that benefit our daily lives on Earth</p>
+            <h1>Introduction</h1>
 
-        <p>Specific impulse (\(I_{sp}\)) is a measure of the fuel
-            efficiency of a rocket or jet engine. It represents the
-            amount of thrust produced per unit of propellant
-            consumed. Higher specific impulse means an engine
-            generates more thrust for the same amount of fuel.</p>
+            <p>Space exploration is the physical investigation of outer space
+                using crewed spacecraft and uncrewed robotic probes. It expands
+                our understanding of the universe, uncovers potential
+                extraterrestrial resources, and drives groundbreaking
+                technologies—like satellite communications and water purification
+                —that benefit our daily lives on Earth</p>
 
-        <p>video</p>
+            <p>Specific impulse (I<sub>sp</sub>) is a measure of the fuel
+                efficiency of a rocket or jet engine. It represents the
+                amount of thrust produced per unit of propellant
+                consumed. Higher specific impulse means an engine
+                generates more thrust for the same amount of fuel.</p>
+        </div>
 
+        <h2>The Space Propulsion Tier List</h2>
+        <p><a href="https://www.linkedin.com/in/jamesdingley">James Dingley</a> explores diverse methods for moving spacecraft, from conventional chemical thrusters to futuristic concepts like laser-propelled solar sails and antimatter engines. This analysis ranks these technologies based on their feasibility, thrust, and efficiency for traveling through the cosmos.</p>
+        <div class="center">
+        <iframe width="1027" height="578" src="https://www.youtube.com/embed/KnLUxrLPSMk" title="The Space Propulsion Tier List" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
         <h2>Personal Opinion</h2>
 
         <p>I think that space travel is a pinnacle of  human ingenuity, pushing the
             boundaries of engineering, science and international cooperation. Space
-            is massive ;the closest star is 4.37 light-years away. It takes the best
+            is massive; <a href="https://en.wikipedia.org/wiki/Proxima_Centauri">the closest star system</a> is 4.37 light-years away. It takes the best
             Mathematics and Science to  even dream about traversing space. Although
             we may never explore 99.99% of the universe, we still have come up with
             interesting technologies to do our best. Here are some of those:</p>
 
-        <p>picture</p>
-
-        <table border="2">
-            <tr><th>currently used</th>
-                <th>plausible</th>
-                <th>not plausible</th>
+        <img src="pictures/ship2.jpg" alt="ship2" width="500px">
+        <h1>Table for Propulsion</h1>
+        <div name="center">
+        <table>
+            <tr><th>Currently used</th>
+                <th>Plausible</th>
+                <th>Not plausible</th>
             </tr>
             <tr><td>Chemical</td>
                 <td>Nuclear Thermal</td>
@@ -56,21 +132,28 @@
             </tr>
             <tr><td>Gravity assists</td>
                 <td>Laser sail</td>
-                <td>warp drives</td>
+                <td>Warp drives</td>
             </tr>
             <tr><td>Oberth effect</td>
                 <td></td>
                 <td></td>
             </tr>
         </table>
-
+        </div>
+        <div name="center">
         <h2>Form</h2>
 
-<form action="/action_page.php">
-  <label for="fname">What is your favourite method of traversal:</label><br>
-  <input type="text" id="fname" name="fname"><br>
-  <input type="submit" value="Submit">
-</form> 
+        <form>
+        <label for="name"><b>What is your favourite method of traversal:</b></label><br>
+        <br>
+        <input type="text" id="name" name="name"><br>
+        <br>
+        <label for="name"><b>Did you like this website?</b></label><br>
+        <input type="radio" id="like" name="like">yes<br>
+        <input type="radio" id="like" name="like">no<br>
+        <input type="submit" value="Submit">
+        </form>
+        </div>
 
 
 
